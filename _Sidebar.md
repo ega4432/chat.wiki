@@ -1,4 +1,4 @@
-Home
+[[Home]]
 
-Images
-- demonstration
+[[Images]]
+- [[demonstration]]
